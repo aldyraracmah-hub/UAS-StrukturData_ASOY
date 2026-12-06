@@ -38,7 +38,7 @@ Kompilasi menggunakan compiler g++ yang mendukung C++17:
 
 `g++ -std=c++17 main.cpp fitur1.cpp fitur2.cpp fitur3.cpp fitur4.cpp fitur5.cpp fitur6.cpp fitur7.cpp -o travel.exe`
 
-Jalankan melalui PowerShell:
+Kemudian jalankan:
 
 `.\travel.exe`
 
