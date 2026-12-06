@@ -3,7 +3,6 @@
 #include <limits>
 #include "data.h"
 #include "fitur.h"
-
 using namespace std;
 
 // Menampilkan daftar paket dalam bentuk tabel.
@@ -28,7 +27,6 @@ static void tampilkanPaketFitur1(const vector<PaketWisata>& data) {
 static bool perluTukarFitur1(const PaketWisata& a, const PaketWisata& b, int pilihan) {
     switch (pilihan) {
         case 1:
-            // Kategori A-Z, jika kategori sama urutkan harga termurah.
             if (a.kategori != b.kategori) return a.kategori > b.kategori;
             return a.harga > b.harga;
         case 2:
@@ -42,7 +40,6 @@ static bool perluTukarFitur1(const PaketWisata& a, const PaketWisata& b, int pil
 // Irayani Kalilah Harahap - Sorting
 // Menggunakan Bubble Sort agar proses sorting terlihat sesuai materi Struktur Data.
 void fitur1() {
-    // Salin dataPaket ke vector agar data asli tidak berubah.
     vector<PaketWisata> data = dataPaket;
     int pilihan;
 
@@ -65,7 +62,6 @@ void fitur1() {
         return;
     }
 
-    // Bubble Sort: elemen terbesar (menurut aturan urutan) bergeser ke belakang tiap putaran.
     for (size_t i = 0; i < data.size(); ++i) {
         for (size_t j = 0; j + 1 < data.size() - i; ++j) {
             if (perluTukarFitur1(data[j], data[j + 1], pilihan)) {
