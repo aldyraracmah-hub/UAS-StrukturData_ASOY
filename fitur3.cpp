@@ -35,7 +35,6 @@ static void tampilkanHasilFitur3(const vector<PaketWisata>& hasil) {
     }
 }
 
-// Irayani Kalilah Harahap - Searching
 // Memakai Linear Search: cek data satu per satu dari awal sampai akhir.
 void fitur3() {
     int pilihan;
