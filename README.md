@@ -44,4 +44,4 @@ Kemudian jalankan:
 
 ## Video Presentasi
 
-Link YouTube: Menyusul.
+Link YouTube: (https://youtu.be/qdc7Sm0I5nw?si=cyJYOgVEb3WmhIk6)
